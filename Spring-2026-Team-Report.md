@@ -15,6 +15,9 @@ Using AWS to see what emails bounced to exclude them from the mailing list
 * [PR 423](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/423)
 
 ## Future Work
+* Refactor merge controller to remove redundancies
+* Fix flaky cucumber tests 
+* Upgrade from Rails 6 to 7
 
 ## Advice and Notes to the Next Team
 * invest time in the setup
