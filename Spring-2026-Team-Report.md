@@ -1,5 +1,7 @@
 ## Summary
-<!-- 2-3 sentences for each of these sections -->
+BJC Teacher Tracker is a Ruby on Rails web application for the Beauty and Joy of Computing program at UC Berkeley. Its main purpose is to manage teachers who sign up to use BJC curriculum materials, especially protected teacher resources. Teachers can register, manage their own information, and, once approved, access protected solutions/content; admins use the app as a central dashboard to review teacher requests, approve or deny access, request more information, and track teacher/school participation.
+
+In practice, the app is both an access-control portal and an admin operations tool. It lets admins manage teacher profiles, schools, email templates, workshops/PD attendance, duplicate records, teacher statistics, and communication workflows. The newer work done this semester adds more operational polish: email editing/validation, server-side table pagination and sorting, PD attendance improvements, AWS SES delivery tracking concepts, school-data cleanup, teacher verification notes, and MailBluster synchronization. 
 
 ## Epics and Major Features Completed
 Mailbluster Integration to send out emails to active teachers
