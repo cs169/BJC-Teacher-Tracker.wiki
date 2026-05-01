@@ -6,7 +6,7 @@ Mailbluster Integration to send out emails to active teachers
 * [PR 410](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/410)
 
 
-Using AWS to see what emails bounced to exclude them from the mailing list
+Using AWS to see what emails bounced to exclude those teachers from the mailing list
 * [PR 418](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/418)
 * [PR 419](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/419)
 * [PR 420](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/420)
@@ -15,9 +15,9 @@ Using AWS to see what emails bounced to exclude them from the mailing list
 * [PR 423](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/423)
 
 ## Future Work
-* Refactor merge controller to remove redundancies
-* Fix flaky cucumber tests 
-* Upgrade from Rails 6 to 7
+* Rails 6 → 7 upgrade: Rails 6 is approaching end-of-life. Upgrading gets better ActiveRecord APIs, and better security. High effort but the right next infrastructure investment.
+* CI fully green: The test suite has flaky or broken tests unrelated to our features. 3 tests always fail and a couple other are non-deterministic
+* Move off Webpacker: It is a good start for a smoother Rails 7 upgrade.
 
 ## Advice and Notes to the Next Team
 * invest time in the setup
@@ -29,5 +29,7 @@ Using AWS to see what emails bounced to exclude them from the mailing list
 * don’t use Windows
 * brainstorm with your team partners on persisting issues
 * document well all the implementations you made
-* maintain a checklist of all the features to implement (or
-* use issues)
+* maintain a checklist of all the features to implement (or use issues)
+
+## Our Final Presentation
+https://drive.google.com/file/d/1Xj44KeMtIuvhBCNZdkzCakz1d1l4JW3-/view
