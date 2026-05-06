@@ -7,7 +7,6 @@ In practice, the app is both an access-control portal and an admin operations to
 Mailbluster Integration to send out emails to active teachers
 * [PR 410](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/410)
 
-
 Using AWS to see what emails bounced to exclude those teachers from the mailing list
 * [PR 418](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/418)
 * [PR 419](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/419)
@@ -16,6 +15,9 @@ Using AWS to see what emails bounced to exclude those teachers from the mailing 
 * [PR 422](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/422)
 * [PR 423](https://github.com/beautyjoy/BJC-Teacher-Tracker/pull/423)
 
+School Merging
+* [PR 88](https://github.com/cs169/BJC-Teacher-Tracker/pull/88)
+
 ## Future Work
 * Rails 6 → 7 upgrade: Rails 6 is approaching end-of-life. Upgrading gets better ActiveRecord APIs, and better security. High effort but the right next infrastructure investment.
 * CI fully green: The test suite has flaky or broken tests unrelated to our features. 3 tests always fail and a couple other are non-deterministic
@@ -23,16 +25,19 @@ Using AWS to see what emails bounced to exclude those teachers from the mailing 
 * Refactor merge controller to remove redundancies
 
 ## Advice and Notes to the Next Team
-* invest time in the setup
-* make sure everyone has access to all the
-* platforms/programs
-* make sure everyone understands the app
-* communicate often and early (give feedback on PRs)
-* make written meeting notes to revisit later
-* don’t use Windows
-* brainstorm with your team partners on persisting issues
-* document well all the implementations you made
-* maintain a checklist of all the features to implement (or use issues)
+* Invest time in the setup
+* Make sure everyone has access to all the platforms/programs
+* Make sure everyone understands the app
+* Communicate often and early with your team and Michael
+* Give feedback on PRs
+* Make written meeting notes to revisit later
+* Don’t use Windows
+* Brainstorm with your team partners on persisting issues
+* Document well all the implementations you made
+* Maintain a checklist of all the features to implement (or use issues)
+* Here is a [link](https://docs.google.com/document/d/1vVcN2Uhu1zbjbBl32IQlLKdWa5BFSGVmPEUCQsDzPqk/edit?usp=sharing) to our progress tracker and notes over the iterations for reference. 
+
+From Kien: I'll be working on bug fixes and updates on the side, so feel free to contact me at k_huynh@berkeley.edu if you have any questions on anything we did. Hopefully, we didn't leave you with too much technical debt.
 
 ## Our Final Presentation
 https://drive.google.com/file/d/1Xj44KeMtIuvhBCNZdkzCakz1d1l4JW3-/view
