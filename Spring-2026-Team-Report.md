@@ -41,3 +41,5 @@ From Kien: I'll be working on bug fixes and updates on the side, so feel free to
 
 ## Our Final Presentation
 https://drive.google.com/file/d/1Xj44KeMtIuvhBCNZdkzCakz1d1l4JW3-/view
+
+_Last updated by_ `@kienthuynh`
