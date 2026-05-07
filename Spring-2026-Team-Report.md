@@ -23,6 +23,8 @@ School Merging
 * CI fully green: The test suite has flaky or broken tests unrelated to our features. 3 tests always fail and a couple other are non-deterministic
 * Move off Webpacker: It is a good start for a smoother Rails 7 upgrade.
 * Refactor merge controller to remove redundancies
+* Move copy button next to snap username from far right to next to username
+* Fix elementary grade_level not being displayed in teacher view
 
 ## Advice and Notes to the Next Team
 * Invest time in the setup
