@@ -22,6 +22,7 @@ School Merging
 * Rails 6 → 7 upgrade: Rails 6 is approaching end-of-life. Upgrading gets better ActiveRecord APIs, and better security. High effort but the right next infrastructure investment.
 * CI fully green: The test suite has flaky or broken tests unrelated to our features. 3 tests always fail and a couple other are non-deterministic
 * Move off Webpacker: It is a good start for a smoother Rails 7 upgrade.
+    -Some notes for this: Need to switch to CSSbuilder and JSbuilder at the same time. If you try going one by one, the other portion will break. I would migrate to CSSbuilder first and then JSbuilder in that order if I were to reattempt this.
 * Refactor merge controller to remove redundancies
 * Move copy button next to snap username from far right to next to username
 * Fix elementary grade_level not being displayed in teacher view
